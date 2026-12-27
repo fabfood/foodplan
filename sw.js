@@ -1,4 +1,4 @@
-const CACHE = 'foodplan-v14-weight-2026-12-26';
+const CACHE = 'foodplan-v15-weight-chart-fix-2026-12-26';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './foodplan-icon.svg'];
 
 self.addEventListener('install', event => {
